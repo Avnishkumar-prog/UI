@@ -1,23 +1,14 @@
-// import { defineConfig } from 'vite'
-// import react from '@vitejs/plugin-react'
-// import tailwindcss from '@tailwindcss/vite'
-
-// // https://vite.dev/config/
-// export default defineConfig({
-//   plugins: [react(), tailwindcss()],
-// })
-
-
-import path from "path" // Import path
+import path from "path"
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
+  base: "/UI/",   // 🔥 IMPORTANT (repo name same hona chahiye)
+
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {
-      // This maps the "@" symbol to your "src" directory
       "@": path.resolve(__dirname, "./src"),
     },
   },
